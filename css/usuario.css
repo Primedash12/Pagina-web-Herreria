@@ -1,0 +1,46 @@
+#container h1{
+    font-size: 35px;
+    display: inline-block;
+}
+
+li>a > li:menu{
+    display:inline-block ;
+    background: #B70E21;
+    color: #fff;
+}
+.btn_new{
+    display: inline-block;
+    background: #B70E21;
+    color: #fff;
+    padding: 5px 25px;
+    border-radius: 4px;
+    margin: 20px;
+    outline: none;
+}
+table{
+    border-collapse: collapse;
+    font-size: 12pt;
+    font-family: 'arial';
+    width: 100%;
+
+}
+
+table th{
+    text-align: left;
+    padding: 10px;
+    background: #B70E21;
+    color: #fff;
+}
+
+table tr:nth-child(odd){
+    background: rgb(236, 114, 114);
+}
+table td{
+    padding: 10px;
+}
+.link_edit{
+    color: rgb(208, 28, 8);    
+}
+.link_delete{
+    color: rgb(208, 28, 8);
+}

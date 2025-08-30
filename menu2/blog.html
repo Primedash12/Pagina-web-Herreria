@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PRODUCTOS</title>
+
+    <script src="https://kit.fontawesome.com/41bcea2ae3.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/principal.css">
+    <link rel="stylesheet" href="css/blog.css">
+
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+
+</head>
+<body>
+
+    <!--Header - menu-->
+    <header>
+
+        <div class="header-content">
+
+            <div class="logo">
+                <img src="../imagenes/Logo.png" alt="" width="100px">
+                <h1>BLACKSMITHING<b>DLC</b></h1>
+            </div>
+
+            <div class="menu" id="show-menu">
+
+                <nav>
+                    <ul>
+                        <li><a href="menu2.html"> <i class="fas fa-home"></i> Inicio</a></li>
+                        <li><a href="#"> <i class=""> </i>Productos</a></li>
+                        <li class="menu-selected"><a href="blog.html" class="text-menu-selected"> 
+                            <i class="fas fa-file-alt"></i>Diseñar</a></li>
+                        <li><a href="../php/contactanos.php"> <i class="fas fa-headset"></i> Contacto</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <div id="ctn-icon-search">
+                <i class="fas fa-search" id="icon-search"></i>
+            </div>
+
+        </div>
+
+        <div id="icon-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </header>
+
+
+    <div id="ctn-bars-search">
+        <input type="text" id="inputSearch" placeholder="¿Qué deseas buscar?">
+    </div>
+
+    <ul id="box-search">
+        <li><a href="../php/Puertas.php"><i class="fas fa-search"></i>Puertas</a></li>
+        <li><a href="../php/Ventanas.php"><i class="fas fa-search"></i>Ventanas</a></li>
+        <li><a href="../php/escaleras.php"><i class="fas fa-search"></i>Escaleras</a></li>
+        <li><a href="../php/protecciones.php"><i class="fas fa-search"></i>Protecciones</a></li>
+        <li><a href="../php/mensulas.php"><i class="fas fa-search"></i>Mensulas</a></li>
+        <li><a href="../php/barandales.php"><i class="fas fa-search"></i>Barandales</a></li>
+        <li><a href="../php/techos.php"><i class="fas fa-search"></i>Techos</a></li>
+        <li><a href="../php/asadores.php"><i class="fas fa-search"></i>Asadores</a></li>
+        <li><a href="../php/adornos.php"><i class="fas fa-search"></i>Adornos</a></li>
+    </ul>
+
+    <div id="cover-ctn-search"></div>
+
+
+    <!--Portada-->
+
+    <div class="container-all" id="move-content">
+
+    
+    <div class="blog-container-cover">
+        <div class="container-info-cover">
+            <h1>¡TODOS NUETROS PRODUCTOS AL ALCANCE DE TUS MANOS!</h1>
+            <p>Si no encuentras lo que buscas, escribenos y lo creamos para ti.</p>
+        </div>
+    </div>
+
+    <div class="container-post">
+
+        <input type="radio" id="TODOS" name="categories" value="TODOS" checked>
+        <input type="radio" id="Puertas" name="categories" value="Puertas">
+        <input type="radio" id="Ventanas" name="categories" value="Ventanas">
+        <input type="radio" id="Escaleras" name="categories" value="Escaleras">
+        <input type="radio" id="Protecciones" name="categories" value="Protecciones">
+        <input type="radio" id="Mensulas" name="categories" value="Mensulas">
+        <input type="radio" id="Barandales" name="categories" value="Barandales">
+        <input type="radio" id="Techos" name="categories" value="Techos">
+        <input type="radio" id="Asadores" name="categories" value="Asadores">
+        <input type="radio" id="Adornos" name="categories" value="Adornos">
+
+        <div class="container-category">
+            <label for="TODOS">TODOS</label>
+     
+        </div>
+
+        <div class="posts">
+
+            <div class="post" data-category="CSS">
+
+                <div class="ctn-img">
+                    <img src="../Prouctos/Puertas/Puerta de seguridad Madrid apertura izq .png" alt="" height="50px">
+                </div>
+                <h2>PUERTAS PRINCIPALES DE SEGURIDAD</h2>
+                <span>PRECIO</span>
+                <ul class="ctn-tag">
+                    <li>IZQUIERDAS</li>
+                    <li>DERECHAS</li>
+                </ul>
+                <a href="../php/Puertas.php"><button>Ver más</button></a>
+
+            </div>
+
+            <div class="post" data-category="Ventanas">
+
+                <div class="ctn-img"><img src="../Prouctos/Ventanas/Ventana rectangular.jpg" alt=""></div>
+                <h2>VENTANA CORREDIZAS</h2>
+                <span>ultimos en venta</span>
+                <ul class="ctn-tag">
+                    <li>Ventanas</li>
+                </ul>
+                <a href="../php/Ventanas.php"><button>Ver más</button></a>
+
+            </div>
+
+            <div class="post" data-category="ESCALERAS">
+
+                <div class="ctn-img"><img src="../Prouctos/Escaleras/escaleras con varandales solera.jpg" alt=""></div>
+                <h2>ESCALERAS A SU PROPIO ESTILO</h2>
+                <span>CON MATERIALES DE ALTA CALIDAD</span>
+                <ul class="ctn-tag">
+                    <li>PERFILES Y MATERIAL SOLIDO</li>
+                </ul>
+                <a href="../php/escaleras.php"><button>Ver más</button></a>
+
+            </div>
+
+            <div class="post" data-category="Protecciones">
+
+                <div class="ctn-img"><img src="../Prouctos/Protecciones/Proteccion ventana moderna.jpg" alt=""></div>
+                <h2>Protecciones diferentes modelos</h2>
+                <span>para ventanas o puertas</span>
+                <ul class="ctn-tag">
+                    <li>De alta calidad</li>
+                </ul>
+                <a href="../php/protecciones.php"><button>Ver mas</button></a>
+
+            </div>
+
+            <div class="post" data-category="Mensulas">
+
+                <div class="ctn-img"><img src="../Prouctos/Mensulas/mensula para macetero.webp" alt=""></div>
+                <h2>Mensulas</h2>
+                <span>Ideales para tus bases de espacios</span>
+                <ul class="ctn-tag">
+                    <li>Los mejores colores y diseños</li>
+                </ul>
+                <a href="../php/mensulas.php"><button>Ver más</button></a>
+
+            </div>
+
+            <div class="post" data-category="Barandales">
+
+                <div class="ctn-img"><img src="../Prouctos/Barandales/barandal para exterior.webp" alt=""></div>
+                <h2>Barandales</h2>
+                <span>Barandales para tus escaleras y fachadas</span>
+                <ul class="ctn-tag">
+                    <li>Varios diseños</li>
+                </ul>
+                <a href="../php/barandales.php"><button>Ver más</button></a>
+
+            </div>
+
+            <div class="post" data-category="Techos">
+
+                <div class="ctn-img"><img src="../Prouctos/Techos/techo con galvateja.jpg.opdownload" alt=""></div>
+                <h2>Techos</h2>
+                <span>!Busca los mejores diseños en techos para tu hogar¡</span>
+                <ul class="ctn-tag">
+                    <li>Busca mas diseños</li>
+                </ul>
+                <a href="../php/techos.php"><button>Ver más</button></a>
+
+            </div>
+
+            <div class="post" data-category="Adornos">
+
+                <div class="ctn-img"><img src="../Prouctos/Adornos/perchero notas musicales.jfif" alt=""></div>
+                <h2>Adornos</h2>
+                <span>!Busca los mejores adornos para tu hogar¡</span>
+                <ul class="ctn-tag">
+                    <li>Busca mas diseños</li>
+                </ul>
+                <a href="../php/adornos.php"><button>Ver más</button></a>
+
+            </div>
+
+
+            
+
+        </div>
+
+    </div>
+
+    <!--Boton de ir hacia arriba-->
+    <div id="button-up">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+
+
+    <div class="container-footer">	
+
+        <footer>
+            <div class="logo-footer">
+                <img src="Imagenes/Logo.png" alt="">
+            </div>
+
+            <div class="redes-footer">
+                <a href="https://www.facebook.com/Blacksmithing-DLC-103358222491348"><i class="fab fa-facebook-f icon-redes-footer"></i></a>
+                <a href="#"><i class="fab fa-google-plus-g icon-redes-footer"></i></a>
+                <a href="#"><i class="fab fa-instagram icon-redes-footer"></i></a>
+            </div>
+
+            <hr>
+            <h4>© 2022 BLACKSMITHING DLC - Todos los Derechos Reservados</h4>
+
+        </footer>
+
+    </div>
+
+</div>
+
+    <script src="../Scrips/scrip.js"></script>
+</body>
+</html>
